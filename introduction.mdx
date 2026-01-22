@@ -1,0 +1,109 @@
+---
+title: Introduction to Raxxit
+description: Discover Raxxit, a development entity founded by Rakshit, specializing in innovative digital solutions to drive business growth through high-quality software development.
+---
+
+## Overview
+
+Raxxit, founded by Sarkheliya Rakshit, empowers businesses with cutting-edge digital solutions. You focus on your core operations while Raxxit handles the development of scalable, high-performance software. Our mission centers on transforming ideas into robust products that accelerate growth and innovation.
+
+<Callout kind="info">
+Raxxit specializes in full-stack development, API integrations, and custom applications tailored to your needs.
+</Callout>
+
+## Key Features and Benefits
+
+Raxxit delivers value through specialized capabilities designed for modern businesses.
+
+<Columns cols={3}>
+  <Card title="Innovative Solutions" icon="zap" href="#use-cases">
+    Build custom applications with the latest technologies, ensuring your product stands out in competitive markets.
+  </Card>
+  <Card title="High-Quality Code" icon="code" href="#features">
+    Benefit from rigorous testing and clean architecture that guarantees reliability and maintainability.
+  </Card>
+  <Card title="Business Growth" icon="trending-up" href="/quickstart">
+    Scale effortlessly as your business expands, with solutions optimized for performance and cost-efficiency.
+  </Card>
+</Columns>
+
+## Target Audience and Use Cases
+
+Raxxit serves diverse industries, from startups to enterprises. Explore how you can apply our expertise.
+
+<Tabs>
+  <Tab title="Startups" icon="sparkles">
+    Rapid prototyping and MVP development to launch your idea quickly.
+    
+    ```javascript
+    // Example: Quick API integration for your startup dashboard
+    const raxxitAPI = 'https://api.example.com/v1/projects';
+    fetch(raxxitAPI, {
+      method: 'POST',
+      headers: { 'Authorization': `Bearer ${YOUR_API_KEY}` },
+      body: JSON.stringify({ name: 'My Startup MVP' })
+    })
+    .then(response => response.json())
+    .then(data => console.log('Project created:', data));
+    ```
+  </Tab>
+  <Tab title="Enterprises" icon="building">
+    Enterprise-grade solutions with security, scalability, and compliance.
+    
+    <ParamField path="projectId" param-type="string" required="true">
+      Your enterprise project identifier.
+    </ParamField>
+  </Tab>
+  <Tab title="Agencies" icon="users">
+    White-label services to enhance your client offerings seamlessly.
+  </Tab>
+</Tabs>
+
+## Quick Start
+
+Get up and running with Raxxit in minutes.
+
+<Steps>
+  <Step title="Sign Up" icon="user-plus">
+    Create your account at `https://dashboard.example.com` and obtain your API key.
+  </Step>
+  <Step title="Install SDK" icon="download">
+    <CodeGroup tabs="npm,yarn">
+    ````bash
+    npm install raxxit-sdk
+    ````
+    ````bash
+    yarn add raxxit-sdk
+    ````
+    </CodeGroup>
+  </Step>
+  <Step title="Initialize" icon="settings">
+    ````javascript
+    import { Raxxit } from 'raxxit-sdk';
+    
+    const client = new Raxxit({ apiKey: 'YOUR_API_KEY' });
+    client.projects.create({ name: 'Hello Raxxit' });
+    ````
+  </Step>
+</Steps>
+
+## Documentation Navigation
+
+<Columns cols={2}>
+  <Card title="Quickstart" icon="rocket" href="/quickstart">
+    Dive into setup and your first project.
+  </Card>
+  <Card title="Authentication" icon="lock" href="/authentication">
+    Secure your API access.
+  </Card>
+  <Card title="API Reference" icon="book-open" href="/api-reference">
+    Full endpoint details.
+  </Card>
+  <Card title="Changelog" icon="git-branch" href="/changelog">
+    Stay updated with releases.
+  </Card>
+</Columns>
+
+<Callout kind="tip">
+Explore the quickstart guide next to build your first Raxxit-powered application.
+</Callout>

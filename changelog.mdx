@@ -1,0 +1,131 @@
+---
+title: Changelog
+description: Track the latest updates, improvements, and new features released for Raxxit to keep your projects current and optimized.
+---
+
+## Recent Updates
+
+Stay current with Raxxit by reviewing these release notes. Each version includes detailed changes to help you upgrade smoothly and leverage new capabilities.
+
+<Update label="2024-10-15" description="v1.2.0" tags={["feature", "improvement"]}>
+
+## New Features
+
+- Added real-time collaboration tools in the dashboard for team projects
+- Introduced webhook support for custom event notifications
+
+## Improvements
+
+- Enhanced API performance by `>30%` for high-traffic applications
+- Updated UI components with better accessibility compliance
+
+## Bug Fixes
+
+- Fixed intermittent login failures during peak hours
+- Resolved configuration sync issues across environments
+
+</Update>
+
+<Update label="2024-09-20" description="v1.1.0" tags={["feature", "bugfix"]}>
+
+## New Features
+
+- Launched Node.js SDK for seamless server-side integration
+- Added project analytics dashboard with export options
+
+## Bug Fixes
+
+- Corrected error handling in CLI commands for invalid inputs
+- Patched security vulnerability in token refresh mechanism
+
+</Update>
+
+<Update label="2024-08-10" description="v1.0.0" tags={["feature", "breaking"]}>
+
+## New Features
+
+- Core CLI tool for project scaffolding and deployment
+- Integrated authentication system with OAuth 2.0 support
+- Basic dashboard for monitoring project metrics
+
+## Breaking Changes
+
+- Updated configuration format from YAML to JSON for better parsing
+
+</Update>
+
+## Upgrade Process
+
+Follow these steps to upgrade Raxxit in your projects. You receive automatic notifications in the dashboard when new versions release.
+
+<Steps>
+  <Step title="Check Current Version" icon="package">
+
+    Run the version check command.
+
+````bash
+npx raxxit --version
+````
+
+  </Step>
+  <Step title="Update CLI" icon="download">
+
+    Install the latest version globally or use npx.
+
+    <CodeGroup tabs="npm,yarn">
+````bash
+npm install -g raxxit@latest
+````
+````bash
+yarn global add raxxit@latest
+````
+    </CodeGroup>
+
+  </Step>
+  <Step title="Update SDK" icon="settings">
+
+    Update your project dependencies.
+
+````bash
+npm update raxxit-sdk
+````
+
+    Verify the update.
+
+````bash
+npm ls raxxit-sdk
+````
+
+  </Step>
+  <Step title="Test Changes" icon="check-circle">
+
+    Run your test suite and check the changelog for breaking changes.
+
+  </Step>
+</Steps>
+
+<Callout kind="tip">
+
+Subscribe to the RSS feed at `https://docs.example.com/changelog.xml` or join the Discord community to get instant notifications on new releases.
+
+</Callout>
+
+## Upcoming Roadmap
+
+Explore what's next for Raxxit. These features prioritize developer feedback and business growth needs.
+
+<Columns cols={3}>
+  <Card title="AI Integration" icon="zap" href="#ai-section">
+    Native AI tools for code generation and optimization.
+  </Card>
+  <Card title="Multi-Cloud Support" icon="cloud" href="#cloud-section">
+    Deploy across AWS, GCP, and Azure seamlessly.
+  </Card>
+  <Card title="Enterprise Features" icon="shield" href="#enterprise-section">
+    Role-based access and compliance certifications.
+  </Card>
+</Columns>
+
+## Feedback
+
+You help shape Raxxit's future. Share suggestions via the feedback form in your dashboard or open a GitHub issue at `https://github.com/raxxit/raxxit/issues`. We review all input quarterly.

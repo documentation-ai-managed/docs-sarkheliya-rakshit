@@ -1,0 +1,170 @@
+---
+title: Getting Started with Raxxit
+description: Quickly set up your Raxxit account and launch your first digital solution project to begin leveraging expert software development services.
+---
+
+## Prerequisites
+
+Before starting, ensure you have the following ready:
+
+<Callout kind="info">
+
+- A modern web browser (Chrome, Firefox, or Safari)
+- An email address for account verification
+- Basic knowledge of software development concepts
+
+</Callout>
+
+Review the [system requirements](https://docs.raxwit.com/system-requirements) if integrating with existing projects.
+
+## Sign Up and Verify Your Account
+
+Raxxit provides a seamless onboarding experience through its dashboard.
+
+<Steps>
+  <Step title="Visit the Dashboard" icon="monitor">
+    Navigate to `https://dashboard.raxwit.com` and click **Sign Up**.
+
+    <Image
+      src="https://example.com/signup-screenshot.png"
+      alt="Raxxit signup page"
+      width="800"
+      height="500"
+    />
+  </Step>
+
+  <Step title="Enter Your Details" icon="user">
+    Provide your email, full name (e.g., Sarkheliya Rakshit), and a strong password. Accept the terms of service.
+  </Step>
+
+  <Step title="Verify Email" icon="mail">
+    Check your inbox for the verification link from `no-reply@raxwit.com` and click it to activate your account.
+  </Step>
+</Steps>
+
+<Callout kind="tip">
+  Use a business email for team collaborations. Verification takes under 2 minutes.
+</Callout>
+
+## Create Your First Project
+
+Once logged in, launch a digital solution project directly from the dashboard.
+
+<Steps>
+  <Step title="Select Project Type" icon="plus">
+    Click **New Project** and choose from templates like "Web App", "Mobile Backend", or "Custom API".
+  </Step>
+
+  <Step title="Configure Basics" icon="settings">
+    Enter project name (e.g., "MyFirstApp"), description, and select tech stack (React, Node.js).
+  </Step>
+
+  <Step title="Generate and Deploy" icon="rocket">
+    Review settings and click **Launch**. Raxxit auto-provisions resources.
+  </Step>
+</Steps>
+
+## Integrate Raxxit SDK
+
+Access development tools by installing the official SDK.
+
+<Tabs>
+  <Tab title="npm (Node.js)" icon="package">
+    Initialize your project and install the SDK:
+
+````bash
+npm init -y
+npm install raxwit-sdk
+````
+
+    Initialize in your app:
+
+````javascript
+import { RaxwitClient } from 'raxwit-sdk';
+
+const client = new RaxwitClient({
+  apiKey: 'YOUR_API_KEY',
+  projectId: 'proj_123abc'
+});
+
+await client.projects.create({
+  name: 'My Integrated App',
+  type: 'web'
+});
+````
+  </Tab>
+
+  <Tab title="Python" icon="python">
+````bash
+pip install raxwit-sdk
+````
+
+````python
+from raxwit_sdk import RaxwitClient
+
+client = RaxwitClient(api_key="YOUR_API_KEY")
+client.projects.create(
+    name="My Python App",
+    project_id="proj_123abc"
+)
+````
+  </Tab>
+</Tabs>
+
+<CodeGroup tabs="JavaScript,Python">
+```javascript
+// Fetch project status
+const status = await client.projects.getStatus('proj_123abc');
+console.log(status);
+```
+
+```python
+# Fetch project status
+status = client.projects.get_status("proj_123abc")
+print(status)
+```
+</CodeGroup>
+
+## Access Development Tools
+
+After project creation, explore the tools dashboard:
+
+| Tool | Description | Access |
+|------|-------------|--------|
+| Code Editor | Real-time collaborative IDE | `/tools/editor` |
+| API Playground | Test endpoints instantly | `/tools/api` |
+| Analytics | Monitor project metrics | `/tools/analytics` |
+
+<Expandable title="Advanced Tool Configuration" default-open="false">
+
+Set custom environments via API:
+
+<ParamField path="env" param-type="string" required="true">
+  Environment name like `production`.
+</ParamField>
+
+<ParamField header="X-API-Key" param-type="string" required="true">
+  Your Raxxit `API_KEY`.
+</ParamField>
+
+</Expandable>
+
+## Next Steps
+
+<Columns cols={3}>
+  <Card title="Authentication" icon="lock" href="/authentication">
+    Secure your projects with API keys and OAuth.
+  </Card>
+
+  <Card title="API Reference" icon="code" href="/api-reference">
+    Full endpoint documentation and SDK methods.
+  </Card>
+
+  <Card title="Best Practices" icon="book-open" href="/best-practices">
+    Scale your digital solutions effectively.
+  </Card>
+</Columns>
+
+<Callout kind="success">
+  Congratulations! You've launched your first Raxxit project. Dive into [project management](/project-management) for more.
+</Callout>
